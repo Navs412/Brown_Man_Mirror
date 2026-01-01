@@ -1,0 +1,29 @@
+# Security: Exclude environment variables containing secrets
+.env
+.env.local
+.env.*.local
+*.env
+
+# Security: Exclude logs that may contain sensitive information
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# OS and IDE files
+.DS_Store
+.vscode/
+.idea/
+
+# Certificates and Keys
+*.pem
+*.key
+*.crt
